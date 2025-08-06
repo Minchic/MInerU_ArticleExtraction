@@ -1,0 +1,20 @@
+# 文献信息提取工作流依赖包
+# LangChain 和 DeepSeek API 集成
+langchain-openai>=0.1.0
+langchain-core>=0.1.0
+
+# 工作流管理
+langgraph>=0.0.40
+
+# 数据处理和Excel导出
+pandas>=2.0.0
+openpyxl>=3.1.0
+xlsxwriter>=3.0.0
+
+# 通用工具
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# HTTP请求处理
+requests>=2.28.0
+httpx>=0.24.0 
